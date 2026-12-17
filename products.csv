@@ -1,0 +1,17 @@
+id,name,category,skin_type,concern,price,key_ingredients,description
+1,Vitamin C Face Serum,Serum,All skin types,"dullness, dark spots, uneven tone",649,"Vitamin C, Ferulic Acid, Hyaluronic Acid",Brightening serum that fades dark spots and gives a glow. Use in the morning followed by sunscreen.
+2,Retinol Night Serum,Serum,Normal to oily,"fine lines, acne marks, texture",799,"Retinol, Squalane, Niacinamide",Night-time serum that smooths texture and fine lines. Start twice a week; may cause mild dryness at first.
+3,Hyaluronic Acid Hydrating Serum,Serum,Dry and dehydrated,"dryness, dehydration, tight skin",599,"Hyaluronic Acid, Vitamin B5, Glycerin",Lightweight serum that deeply hydrates and plumps skin without feeling sticky.
+4,Niacinamide 10% Serum,Serum,Oily and acne-prone,"open pores, oil control, acne marks",549,"Niacinamide, Zinc PCA",Controls excess oil and minimises the look of pores. Suitable for daily use.
+5,Salicylic Acid Face Wash,Cleanser,Oily and acne-prone,"acne, blackheads, excess oil",349,"Salicylic Acid, Tea Tree, Aloe Vera",Gel cleanser that unclogs pores and helps prevent breakouts.
+6,Gentle Hydrating Cleanser,Cleanser,Dry and sensitive,"dryness, sensitivity",329,"Ceramides, Glycerin, Oat Extract",Creamy sulphate-free cleanser that cleans without stripping the skin barrier.
+7,Ceramide Barrier Moisturizer,Moisturizer,Dry and sensitive,"dryness, irritation, damaged barrier",499,"Ceramides, Shea Butter, Panthenol",Rich cream that repairs the skin barrier and locks in moisture.
+8,Oil-Free Gel Moisturizer,Moisturizer,Oily and combination,"oiliness, dehydration",449,"Hyaluronic Acid, Aloe Vera, Green Tea",Light gel moisturizer that hydrates without a greasy finish.
+9,SPF 50 PA++++ Sunscreen,Sunscreen,All skin types,"sun damage, tanning, pigmentation",499,"Zinc Oxide, Vitamin E, Aloe",Broad-spectrum matte sunscreen with no white cast. Reapply every 2-3 hours outdoors.
+10,Red Wine Face Mask,Mask,Normal and dull skin,"dullness, tired skin",399,"Red Wine Extract, Grape Seed, Vitamin C",Antioxidant-rich mask that revives dull skin. Use once or twice a week.
+11,Clay Detox Mask,Mask,Oily and combination,"blackheads, oil, clogged pores",379,"Bentonite Clay, Charcoal, Tea Tree",Deep-cleansing clay mask. Rinse after 10 minutes; use once a week.
+12,Under Eye Cream with Caffeine,Eye Care,All skin types,"dark circles, puffiness",549,"Caffeine, Peptides, Vitamin K",Reduces the look of dark circles and puffiness with regular use.
+13,Argan Hair Oil,Hair Care,All hair types,"frizz, dryness, split ends",449,"Argan Oil, Vitamin E",Lightweight hair oil that tames frizz and adds shine.
+14,Onion Hair Serum,Hair Care,All hair types,"hair fall, thinning, scalp health",499,"Onion Extract, Biotin, Redensyl",Scalp serum aimed at reducing hair fall with consistent use for 8-12 weeks.
+15,AHA BHA Exfoliating Toner,Toner,Normal to oily,"rough texture, blackheads, dullness",499,"Glycolic Acid, Salicylic Acid, Witch Hazel",Exfoliating toner for smoother skin. Use 2-3 times a week at night and avoid layering with retinol.
+16,Lip Balm with SPF 15,Lip Care,All skin types,"dry lips, tanning",199,"Shea Butter, Vitamin E, SPF 15",Nourishing tinted lip balm with sun protection.
